@@ -1,0 +1,172 @@
+{
+  "metadata": {
+    "title": "MomCare+ | Your Parenting Companion",
+    "description": "Maternal and child care application from pregnancy to age 6"
+  },
+  "nav": {
+    "home": "Home",
+    "pregnancy": "Pregnancy",
+    "development": "Development",
+    "nutrition": "Nutrition",
+    "selfCare": "Self-Care",
+    "tools": "Tools",
+    "tracking": "Tracking",
+    "login": "Login",
+    "signup": "Sign Up"
+  },
+  "home": {
+    "hero": {
+      "title": "Your Trusted",
+      "subtitle": "Parenting Companion",
+      "description": "Journey with you from pregnancy to your child's 6th birthday. Evidence-based information and easy-to-use development tracking tools.",
+      "ctaTrack": "Start Tracking",
+      "ctaBrowse": "Browse Content"
+    },
+    "timeline": {
+      "title": "Select Your Stage",
+      "pregnancy": "Pregnancy",
+      "newborn": "Newborn",
+      "infant": "0-1 Year",
+      "toddler": "1-3 Years",
+      "preschool": "3-6 Years"
+    },
+    "features": {
+      "title": "Key Features",
+      "tracking": {
+        "title": "Development Tracking",
+        "description": "Record and track your child's monthly milestones with timely reminders."
+      },
+      "nutrition": {
+        "title": "Nutrition Guide",
+        "description": "Age-appropriate food and supplements for mothers and children."
+      },
+      "checklists": {
+        "title": "Ready-to-Use Checklists",
+        "description": "Hospital bag, vaccination schedule, and printable development checklists."
+      },
+      "selfcare": {
+        "title": "Mom's Self-Care",
+        "description": "Mental health tips and postpartum recovery guidance."
+      }
+    },
+    "disclaimer": "Information on this website is for educational purposes only and is not medical advice. Please consult your doctor."
+  },
+  "pregnancy": {
+    "title": "Pregnancy Journey",
+    "subtitle": "Information and guidance for expecting mothers",
+    "trimester1": {
+      "title": "First Trimester",
+      "weeks": "Weeks 1-12",
+      "description": "The beginning of pregnancy. Your baby is developing vital organs."
+    },
+    "trimester2": {
+      "title": "Second Trimester",
+      "weeks": "Weeks 13-26",
+      "description": "The middle stage where you feel more comfortable. Baby starts moving."
+    },
+    "trimester3": {
+      "title": "Third Trimester",
+      "weeks": "Weeks 27-40",
+      "description": "Preparing for delivery. Your baby is fully grown."
+    },
+    "sections": {
+      "whatToDo": "What to Do",
+      "bodyChanges": "Body Changes",
+      "nutrition": "Nutrition & Supplements",
+      "checkups": "Medical Checkups",
+      "warnings": "Warning Signs",
+      "babyDevelopment": "Baby Development"
+    }
+  },
+  "development": {
+    "title": "Child Development 0-6 Years",
+    "subtitle": "Track your child's development by age",
+    "ageGroups": {
+      "newborn": "Newborn (0-1 month)",
+      "1-3months": "1-3 Months",
+      "4-6months": "4-6 Months",
+      "7-12months": "7-12 Months",
+      "1-2years": "1-2 Years",
+      "2-3years": "2-3 Years",
+      "3-4years": "3-4 Years",
+      "4-5years": "4-5 Years",
+      "5-6years": "5-6 Years"
+    },
+    "categories": {
+      "physical": "Physical Development",
+      "cognitive": "Cognitive & Emotional",
+      "speech": "Speech & Language",
+      "motor": "Motor Skills",
+      "sleep": "Sleep & Behavior"
+    },
+    "redFlags": "Red Flags",
+    "tips": "Tips for Parents"
+  },
+  "tracking": {
+    "title": "Development Tracking",
+    "addChild": "Add Child",
+    "myChildren": "My Children",
+    "milestones": "Milestones",
+    "status": {
+      "achieved": "Achieved",
+      "notYet": "Not Yet",
+      "concerned": "Concerned"
+    },
+    "form": {
+      "name": "Child's Name",
+      "dob": "Date of Birth",
+      "gender": "Gender",
+      "male": "Male",
+      "female": "Female",
+      "save": "Save",
+      "cancel": "Cancel"
+    },
+    "empty": "No children added yet. Click the button above to add."
+  },
+  "nutrition": {
+    "title": "Nutrition",
+    "forMother": "For Mothers",
+    "forChild": "For Children",
+    "supplements": "Supplements",
+    "foodsToAvoid": "Foods to Avoid",
+    "mealIdeas": "Meal Ideas"
+  },
+  "selfCare": {
+    "title": "Mom's Self-Care",
+    "postpartum": "Postpartum Recovery",
+    "mentalHealth": "Mental Health",
+    "stress": "Stress Management",
+    "sleep": "Sleep"
+  },
+  "tools": {
+    "title": "Checklists & Tools",
+    "hospitalBag": "Hospital Bag",
+    "vaccination": "Vaccination Schedule",
+    "devChecklist": "Development Checklist",
+    "doctorVisit": "Doctor Visit Prep",
+    "print": "Print",
+    "download": "Download"
+  },
+  "common": {
+    "readMore": "Read More",
+    "learnMore": "Learn More",
+    "back": "Back",
+    "next": "Next",
+    "previous": "Previous",
+    "loading": "Loading...",
+    "error": "An error occurred",
+    "retry": "Try Again",
+    "week": "Week",
+    "month": "Month",
+    "year": "Year",
+    "age": "Age"
+  },
+  "footer": {
+    "about": "About Us",
+    "contact": "Contact",
+    "privacy": "Privacy Policy",
+    "terms": "Terms of Use",
+    "disclaimer": "Information on this website is not intended to replace professional medical advice.",
+    "copyright": "© 2025 MomCare+ All rights reserved."
+  }
+}
